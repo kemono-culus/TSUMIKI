@@ -147,6 +147,15 @@ header {
   color: gray;
 }
 
+.site_info #news {
+  color: white;
+  background: #ff77bb;
+  padding: 4px 24px 6px;
+  border-radius: 16px;
+  margin-top: 32px;
+  text-align: center;
+}
+
 .genre_list {
   display: flex;
   flex-direction: row;
